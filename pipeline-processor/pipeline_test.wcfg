@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="/home/ise/ise-projects/Lab3/PIPELINE_test_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="numeric_std" />
+            <top_module name="pipeline_test" />
+            <top_module name="reg_array_pkg" />
+            <top_module name="std_logic_1164" />
+            <top_module name="std_logic_arith" />
+            <top_module name="std_logic_signed" />
+            <top_module name="textio" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="37" />
+   <wvobject fp_name="/pipeline_test/clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/rst" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff0000</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider22" type="divider">
+      <obj_property name="label">INSTRUCTION</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/pc_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">pc_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_out[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ffa500</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/instruction" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">instruction[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instruction[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider42" type="divider">
+      <obj_property name="label">OUTPUTS</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/alu_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">alu_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_out[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ffa500</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/mem_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">mem_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_out[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/EXMEM/data_out4" type="array" db_ref_id="1">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">data_out4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_out4[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="label">MEM_DATAIN</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider29" type="divider">
+      <obj_property name="label">FORWARDING</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/forwarda" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">forwarda[1:0]</obj_property>
+      <obj_property name="ObjectShortName">forwarda[1:0]</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff0000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/forwardb" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">forwardb[1:0]</obj_property>
+      <obj_property name="ObjectShortName">forwardb[1:0]</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff0000</obj_property>
+   </wvobject>
+   <wvobject fp_name="group77" type="group">
+      <obj_property name="label">ForwrdUnit Inputs</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/pipeline_test/exmem_write_reg" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">exmem_write_reg[4:0]</obj_property>
+         <obj_property name="ObjectShortName">exmem_write_reg[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/pipeline_test/memwb_write_reg" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">memwb_write_reg[4:0]</obj_property>
+         <obj_property name="ObjectShortName">memwb_write_reg[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/pipeline_test/exmem_rf_wren" type="logic" db_ref_id="1">
+         <obj_property name="ElementShortName">exmem_rf_wren</obj_property>
+         <obj_property name="ObjectShortName">exmem_rf_wren</obj_property>
+      </wvobject>
+      <wvobject fp_name="/pipeline_test/memwb_rf_wren" type="logic" db_ref_id="1">
+         <obj_property name="ElementShortName">memwb_rf_wren</obj_property>
+         <obj_property name="ObjectShortName">memwb_rf_wren</obj_property>
+      </wvobject>
+      <wvobject fp_name="/pipeline_test/idex_rs_reg" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">idex_rs_reg[4:0]</obj_property>
+         <obj_property name="ObjectShortName">idex_rs_reg[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/pipeline_test/idex_rt_reg" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">idex_rt_reg[4:0]</obj_property>
+         <obj_property name="ObjectShortName">idex_rt_reg[4:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="divider30" type="divider">
+      <obj_property name="label">HAZARD DETECTION</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/hazardDetection/stall" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">stall</obj_property>
+      <obj_property name="ObjectShortName">stall</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/InstrFetch/progCounter/pc_lden" type="logic" db_ref_id="1">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">pc_lden</obj_property>
+      <obj_property name="ObjectShortName">pc_lden</obj_property>
+      <obj_property name="label">PC_LdEn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/IFID/wren" type="logic" db_ref_id="1">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">wren</obj_property>
+      <obj_property name="ObjectShortName">wren</obj_property>
+      <obj_property name="label">IFID_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/Decode/RF/wren" type="logic" db_ref_id="1">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">wren</obj_property>
+      <obj_property name="ObjectShortName">wren</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#00ff00</obj_property>
+      <obj_property name="label">RF_WrEn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/Memory/MEM/we" type="logic" db_ref_id="1">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">we</obj_property>
+      <obj_property name="ObjectShortName">we</obj_property>
+      <obj_property name="label">MEM_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/hazardDetection/idex_mem_read" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">idex_mem_read</obj_property>
+      <obj_property name="ObjectShortName">idex_mem_read</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider19" type="divider">
+      <obj_property name="label">REGISTER FILE</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/rf_a_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">rf_a_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf_a_out[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ffff00</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/rf_b_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">rf_b_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rf_b_out[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ffff00</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/Decode/RF/ard1" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">ard1[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ard1[4:0]</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ffa500</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/Decode/RF/ard2" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">ard2[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ard2[4:0]</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ffa500</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/Decode/RF/awr" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">awr[4:0]</obj_property>
+      <obj_property name="ObjectShortName">awr[4:0]</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff00ff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/Decode/RF/din" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">din[31:0]</obj_property>
+      <obj_property name="ObjectShortName">din[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff00ff</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider20" type="divider">
+      <obj_property name="label">EXECUTE</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/exmem_alu_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">exmem_alu_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">exmem_alu_out[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/memwb_alu_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">memwb_alu_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">memwb_alu_out[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/Execute/forwardMUXB/dataout" type="array" db_ref_id="1">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">dataout[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dataout[31:0]</obj_property>
+      <obj_property name="label">ALU_B</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/alu_zero" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">alu_zero</obj_property>
+      <obj_property name="ObjectShortName">alu_zero</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ffff00</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/alu_carry_out" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">alu_carry_out</obj_property>
+      <obj_property name="ObjectShortName">alu_carry_out</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#a0a0a4</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/alu_overflow" type="logic" db_ref_id="1">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">alu_overflow</obj_property>
+      <obj_property name="ObjectShortName">alu_overflow</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#a0a0a4</obj_property>
+      <obj_property name="label">alu_overflow</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider21" type="divider">
+      <obj_property name="label">MEMORY</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/memwb_mem_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">memwb_mem_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">memwb_mem_out[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pipeline_test/uut/datapathMODULE/WriteBackMUX/sel" type="logic" db_ref_id="1">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">sel</obj_property>
+      <obj_property name="ObjectShortName">sel</obj_property>
+      <obj_property name="label">RF_WrData_sel</obj_property>
+   </wvobject>
+</wave_config>
